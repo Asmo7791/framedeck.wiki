@@ -28,8 +28,11 @@ Every widget sizes itself from the space it gets, from a 240 px round cooler scr
 
 Pick an **Esports** league in the Sports scores widget.
 
-- **Dota 2** works right away (data from [OpenDota](https://www.opendota.com)): live and recent pro matches.
-- **League of Legends, Counter-Strike 2, Valorant, Overwatch, Rainbow Six Siege and Rocket League** use [PandaScore](https://pandascore.co). Make a free account, copy your API token, and paste it into the widget's **PandaScore token** box. The token stays on your computer: other devices on your network never see it.
+No account is needed.
+
+- **Dota 2** comes from [OpenDota](https://www.opendota.com): live and recent pro matches.
+- **League of Legends, Counter-Strike 2, Valorant, Overwatch, Rainbow Six Siege and Rocket League** come from [PandaScore](https://pandascore.co) through FrameDeck's shared esports feed: live, upcoming and recent matches.
+- If the shared feed is busy or down, make a free PandaScore account and paste your API token into the widget's **Your own PandaScore token** box. Your token goes straight to PandaScore and stays on your computer; other devices on your network never see it.
 
 Type a team's short name or part of its name in **Only this team** to follow one team.
 
