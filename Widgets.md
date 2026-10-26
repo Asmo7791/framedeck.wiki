@@ -12,16 +12,32 @@ Every widget sizes itself from the space it gets, from a 240 px round cooler scr
 | Text | Any text: a note, quote or heading |
 | Image & video | A photo, GIF or short looping video (up to 60 s; PNG, JPG, GIF, WebP, MP4, MOV, WebM) |
 | Hacker News | Top stories right now; tap one to read |
-| News feed | Headlines from any RSS or Atom feed; tap one to read |
+| News feed | Headlines from 19 ready-made feeds (BBC, NPR, The Guardian, NYT, Al Jazeera, CNBC, The Economist, The Verge, Ars Technica, TechCrunch, Engadget, Wired, NASA, ScienceDaily, ESPN, BBC 中文…), or choose **Custom link…** and paste any RSS or Atom feed |
 | World clocks | Several cities at a glance |
 | Calendar events | Upcoming events from an iCal link (for example Google Calendar's "secret address in iCal format") |
-| Sports scores | Live and recent games (NBA, NFL, MLB, soccer and more) |
+| Sports scores | Live and recent games: NBA, NFL, MLB, NHL, college sports, soccer leagues, and **esports** (see below) |
 | Crypto prices | Prices and 24 h change from CoinGecko |
 | Air quality | US AQI and PM2.5 from Open-Meteo |
 | Sun & moon | Moon phase, plus sunrise and sunset for a city |
 | 🎵 Now playing | What Spotify or Apple Music is playing (Mac only) |
 | Rotating text | Cycles through quotes, reminders or facts |
 | Kraken stats | Liquid, CPU and GPU temperature when shown on an NZXT Kraken (see [[NZXT Kraken LCD]]) |
-| Web page | Embeds a web page (some sites block this) |
+| Web page | Embeds a web page, such as a StreamElements overlay (some sites block embedding) |
+
+## Esports
+
+Pick an **Esports** league in the Sports scores widget.
+
+- **Dota 2** works right away (data from [OpenDota](https://www.opendota.com)): live and recent pro matches.
+- **League of Legends, Counter-Strike 2, Valorant, Overwatch, Rainbow Six Siege and Rocket League** use [PandaScore](https://pandascore.co). Make a free account, copy your API token, and paste it into the widget's **PandaScore token** box. The token stays on your computer: other devices on your network never see it.
+
+Type a team's short name or part of its name in **Only this team** to follow one team.
+
+## Stream overlays (StreamElements and similar)
+
+Overlay links made for OBS browser sources usually work in the **Web page** widget: paste the overlay link as the address. Overlays have a see-through background, so set the widget's **Background** to **None** to see your screen behind it.
+
+- Sound usually plays in FrameDeck's own display windows. Phones, tablets and some browsers block it until you tap the page.
+- The overlay link works like a password. While network sharing is on, other devices on your network can see it in the screen's settings.
 
 Want something else? Make it yourself in Widget Studio: see [[Writing Widgets]]. You can also hover any built-in widget and click **✎** to change its code.

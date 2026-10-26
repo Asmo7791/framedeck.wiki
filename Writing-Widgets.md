@@ -8,7 +8,7 @@ Widgets are plain HTML, CSS and JavaScript. **Widget Studio** shows a live previ
 4. **Change a built-in widget.** Hover any widget in the list and click **✎**, or select one on the screen and click **Edit code**. Save changes it everywhere; **Reset to original** undoes it. **Save as…** makes your own copy and leaves the built-in alone.
 5. **Share it.** **Export** saves a `.framedeck-widget.json` file. Others add it with **Import** under My widgets.
 
-Widgets you write run in a sandbox: they can't change your layouts or files. They can load data from the internet and your local network, so only import widgets from people you trust.
+Widgets you write run in a sandbox: they can't change your layouts or files, and they can only load data from public internet addresses, not your local network.
 
 ## Reference
 
@@ -48,7 +48,7 @@ widget({
 | `ctx.color` | `'full' \| 'eink6' \| 'mono'` |
 | `ctx.data`, `ctx.error` | Result of `data()` |
 | `ctx.editor` | `true` while editing |
-| `ctx.fetchText(url)` | Load any web address (no CORS problems) |
+| `ctx.fetchText(url)` | Load any public web address (no CORS problems; local network addresses are blocked) |
 | `ctx.fetchJSON(path)` | FrameDeck's own data (below) |
 | `ctx.every(ms, fn)` | A timer that stops with the widget |
 
