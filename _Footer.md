@@ -1,0 +1,1 @@
+[Download FrameDeck](https://github.com/Asmo7791/framedeck/releases/latest) · [Report a bug](https://github.com/Asmo7791/framedeck/issues/new/choose) · [Source code](https://github.com/Asmo7791/framedeck)
