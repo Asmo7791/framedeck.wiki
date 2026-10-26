@@ -22,6 +22,6 @@ Every screen is a grid you lay out yourself. Widgets pick their own layout from 
 - [[Supporting FrameDeck]]: donations and supporter keys.
 - For developers: [[Building from Source]] and [[Releasing]].
 
-These guides are also built into the app: click **Guides** at the top of the editor.
+These guides are also built into the app (in English, 简体中文 and 繁體中文): click **Guides** at the top of the editor.
 
 FrameDeck is inspired by [EpaperSystem](https://github.com/Feeengyuuu/EpaperSystem) by Feeengyuuu (no code was copied). It's free and open source under the [MIT license](https://github.com/Asmo7791/framedeck/blob/main/LICENSE).

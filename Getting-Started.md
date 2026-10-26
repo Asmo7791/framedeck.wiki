@@ -1,5 +1,9 @@
 The editor has three parts: screens, pages and widgets on the left, your screen in the middle, and settings for whatever is selected on the right.
 
+## Language
+
+On first start, FrameDeck asks which language to use: **English**, **简体中文** or **繁體中文**. Change it any time in **Settings → Language**. The editor, guides, display page and menus follow it; the text on your screens is whatever you type.
+
 ## Screens
 
 A **screen** is one physical display. Under **Screens**, click **+ Add** and pick a size, or choose one of your connected displays to match it pixel for pixel. When you plug in a new monitor, FrameDeck offers to make a screen for it.
