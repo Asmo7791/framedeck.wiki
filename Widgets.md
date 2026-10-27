@@ -19,10 +19,18 @@ Every widget sizes itself from the space it gets, from a 240 px round cooler scr
 | Crypto prices | Prices and 24 h change from CoinGecko |
 | Air quality | US AQI and PM2.5 from Open-Meteo |
 | Sun & moon | Moon phase, plus sunrise and sunset for a city |
+| 🍅 Pomodoro timer | Focus sessions with short and long breaks; Start, Pause, Skip and Reset buttons, and an optional chime |
+| 💧 Water tracker | Tap ＋ for each glass; daily goal, amount in ml or oz, and a reminder if it's been a while |
+| ✅ Habit tracker | Tick off daily habits; shows the last 7 days and your streaks |
+| 🧘 Move breaks | Counts down to your next break and suggests a stretch; tap Done after it |
 | 🎵 Now playing | What Spotify or Apple Music is playing (Mac only) |
 | Rotating text | Cycles through quotes, reminders or facts |
 | Kraken stats | Liquid, CPU and GPU temperature when shown on an NZXT Kraken (see [[NZXT Kraken LCD]]) |
 | Web page | Embeds a web page, such as a StreamElements overlay (some sites block embedding) |
+
+## Tap-to-use widgets
+
+The pomodoro, water, habit and move-break widgets have buttons. Use them on a tablet, phone or touch screen showing the screen (see [[Tablets and Phones]]), or in a display window with the mouse. Their progress is saved on the computer running FrameDeck, so every screen showing the same widget stays in step, and water and habits start fresh each day at midnight (that computer's time).
 
 ## Rainmeter skins
 

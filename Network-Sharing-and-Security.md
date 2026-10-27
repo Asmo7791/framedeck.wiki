@@ -10,6 +10,7 @@ Even with sharing on:
 - The **editor** and everything that changes settings work only from the computer FrameDeck runs on. Other devices can view screens, not edit them.
 - Requests from other devices can only fetch **public** internet addresses, so a shared display can't be used to probe your network. The address is checked at the moment of connecting, so DNS tricks can't swap in a private one. Built-in widgets on this computer can still reach local services (for example Home Assistant or a Pi).
 - FrameDeck only answers to its own addresses (`localhost`, IP addresses, or this computer's name) and rejects API calls from other websites, so a web page can't trick your browser into talking to it ("DNS rebinding").
+- Phones and tablets can use a screen's **tap-to-use widgets** (log water, tick habits, run the pomodoro), and nothing else.
 - **Calendar and news-feed links are hidden** from other devices. They get a reference instead, and FrameDeck fetches the feed for them, so a private iCal link never leaves your computer.
 
 While sharing is on, anyone on your network can still see the rest of your screens' layouts and settings, including the code and settings of your own widgets. Use it on networks you trust (home, not café Wi-Fi).
