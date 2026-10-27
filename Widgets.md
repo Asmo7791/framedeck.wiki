@@ -24,6 +24,10 @@ Every widget sizes itself from the space it gets, from a 240 px round cooler scr
 | Kraken stats | Liquid, CPU and GPU temperature when shown on an NZXT Kraken (see [[NZXT Kraken LCD]]) |
 | Web page | Embeds a web page, such as a StreamElements overlay (some sites block embedding) |
 
+## Rainmeter skins
+
+The **Rainmeter skin** widget shows skins made for Rainmeter. See [[Rainmeter Skins]].
+
 ## Esports
 
 Pick an **Esports** league in the Sports scores widget.

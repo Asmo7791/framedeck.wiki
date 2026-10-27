@@ -17,6 +17,7 @@ Every screen is a grid you lay out yourself. Widgets pick their own layout from 
 - [[Widgets]]: every built-in widget and what it shows.
 - [[Writing Widgets]]: make your own with Widget Studio, including the full widget reference.
 - [[Page Presets and Sharing]]: ready-made pages, and sharing layouts and widgets as files.
+- [[Rainmeter Skins]]: show Rainmeter desktop skins on your screens.
 - [[Network Sharing and Security]]: what other devices on your network can and can't do.
 - [[Troubleshooting]]: fixes for common problems.
 - [[Supporting FrameDeck]]: donations and supporter keys.

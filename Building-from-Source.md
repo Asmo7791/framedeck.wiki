@@ -20,6 +20,8 @@ npm run dist           # build installers for this computer's system into releas
 - `app/editor.*`: the layout editor. `app/display.*`: the player page used by display windows, tablets, kiosks and NZXT CAM.
 - `app/shared/`: screen profiles and themes, built-in widgets (`widgets.js`, `widgets-extra.js`), the layout renderer, the sandboxed custom-widget runtime, and page presets.
 
+- `addons/`: optional add-ons, such as `addons/rainmeter/` (the Rainmeter skin reader). Each has its own README.
+
 ## Contributing
 
 Bug reports, widget ideas and pull requests are welcome. Run `npm run check` before opening a pull request. See [CONTRIBUTING.md](https://github.com/Asmo7791/framedeck/blob/main/CONTRIBUTING.md) for widget conventions; [[Writing Widgets]] covers the widget API.

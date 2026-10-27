@@ -14,6 +14,7 @@
 - [[Widgets]]
 - [[Writing Widgets]]
 - [[Page Presets and Sharing]]
+- [[Rainmeter Skins]]
 
 **Help**
 - [[Network Sharing and Security]]
