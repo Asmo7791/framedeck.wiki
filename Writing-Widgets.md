@@ -10,6 +10,15 @@ Widgets are plain HTML, CSS and JavaScript. **Widget Studio** shows a live previ
 
 Widgets you write run in a sandbox: they can't change your layouts or files, and they can only load data from public internet addresses, not your local network.
 
+## Code check
+
+Widget Studio checks your code every time it runs and lists findings at the top of the console. Click a line number to jump to it.
+
+- **⚠ Risk**: something that could be misused, such as putting text from a feed or API into HTML without `esc()`, running code from a string (`eval`), adding `<script>` tags, or a password or API key written into the code.
+- **💡 Tip**: a better way to do something, such as using `ctx.fetchText` instead of `fetch`, `https://` instead of `http://`, or `ctx.every` instead of `setInterval`.
+
+Importing a widget file also runs the check and tells you how many risks it found.
+
 ## Reference
 
 The same reference is in the **Reference** tab of Widget Studio.
